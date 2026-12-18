@@ -30,7 +30,7 @@ DICCIONARIO_CONCEPTOS = {
 st.set_page_config(page_title="Casa Dorada - Folio USD", layout="wide")
 
 # --- PANEL LATERAL ---
-tipo_cambio = st.sidebar.number_input("Tipo de Cambio (1 USD = ? MXN)", min_value=1.0, value=16.00, step=0.01)
+tipo_cambio = st.sidebar.number_input("Tipo de Cambio (1 USD = ? MXN)", min_value=1.0, value=18.20, step=0.01)
 nombre_manual = st.sidebar.text_input("Nombre del Huésped (Manual):", value="")
 
 # --- 2. CLASE PDF OPTIMIZADA ---
